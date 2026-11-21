@@ -106,7 +106,8 @@ nnoremap <silent> <leader><space> :write<cr>
 nnoremap <silent> <leader><esc> :bdelete<cr>
 nnoremap <silent> <leader>q :qa<cr>
 nnoremap <silent> <leader>Q :q!<cr>
-nnoremap q<leader> :q<cr>
+nnoremap <silent> q<leader> :q<cr>
+nnoremap <silent> zx :q<cr>
 
 function! ProjectFilePath()
   let root = ProjectRootGuess()
