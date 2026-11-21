@@ -747,3 +747,7 @@ Abolish eart earth
 Abolish significatn significant
 Abolish styel style
 Abolish hsitory history
+Abolish pharase phrase
+Abolish interestd interested
+Abolish wil will
+Abolish iamge image
