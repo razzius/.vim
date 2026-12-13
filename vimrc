@@ -131,6 +131,7 @@ inoremap <C-b> <C-o>h
 inoremap <C-d> <C-o>x
 inoremap <S-tab> <C-o><<
 inoremap <C-e> <C-o>$
+inoremap <c-v> <C-o>p
 
 " Command mode keybindings
 cnoremap <C-a> <Home>
