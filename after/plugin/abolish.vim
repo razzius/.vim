@@ -753,3 +753,4 @@ Abolish wil will
 Abolish iamge image
 Abolish remoe remote
 Abolish remoet remote
+Abolish weigth weight
