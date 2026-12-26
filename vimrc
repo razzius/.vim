@@ -115,6 +115,9 @@ function! ProjectFilePath()
   return slice(filename, strlen(root) + 1)
 endfunction
 
+nnoremap <silent> <leader>ec :execute 'edit ' . split(expand("%"), '\.')[0] . '.c'<cr>
+nnoremap <silent> <leader>eh :execute 'edit ' . split(expand("%"), '\.')[0] . '.h'<cr>
+
 nnoremap <silent> <leader>fp :let @+ = ProjectFilePath() <bar> :echo ProjectFilePath()<cr>
 nnoremap <silent> <leader>fi :e $MYVIMRC<cr>
 nnoremap <silent> <leader>fa :execute 'edit ' . g:abbrevs_file<cr>
@@ -129,6 +132,7 @@ nnoremap <silent> Q @q
 inoremap <C-k> <C-o>D
 inoremap <C-b> <C-o>h
 inoremap <C-d> <C-o>x
+inoremap <C-j> <esc>o
 inoremap <S-tab> <C-o><<
 inoremap <C-e> <C-o>$
 inoremap <c-v> <C-o>p
@@ -257,8 +261,8 @@ let g:ale_lint_on_enter = 0
 
 Package https://github.com/junegunn/fzf
 Package https://github.com/junegunn/fzf.vim
-Package https://github.com/dbakker/vim-projectroot
 
+Package https://github.com/dbakker/vim-projectroot
 nnoremap <leader>ff :execute 'Files' ProjectRootGuess()<cr>
 nnoremap <leader>fr :execute 'History'<cr>
 
