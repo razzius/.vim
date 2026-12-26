@@ -753,3 +753,6 @@ Abolish wil will
 Abolish iamge image
 Abolish remoe remote
 Abolish remoet remote
+Abolish dcotro doctor
+Abolish homeostassi homeostasis
+Abolish tehory theory
