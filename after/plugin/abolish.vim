@@ -754,3 +754,6 @@ Abolish iamge image
 Abolish remoe remote
 Abolish remoet remote
 Abolish weigth weight
+Abolish dcotro doctor
+Abolish homeostassi homeostasis
+Abolish tehory theory
