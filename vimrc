@@ -183,7 +183,18 @@ endfunction
 
 augroup trim-trailing-whitespace
   autocmd!
-  autocmd BufWritePre * :call TrimTrailingWhitespace()
+  autocmd BufWritePre * call TrimTrailingWhitespace()
+augroup END
+
+function! DimScreen()
+  highlight Normal ctermfg=darkgray
+  highlight Keyword ctermfg=darkgray
+  redraw!
+endfunction
+
+augroup dim-on-exit
+  autocmd!
+  autocmd VimLeave * call DimScreen()
 augroup END
 
 Package https://github.com/Vimjas/vim-python-pep8-indent
@@ -201,6 +212,9 @@ endif
 let &t_SI = "\<Esc>[6 q"
 let &t_SR = "\<Esc>[4 q"
 let &t_EI = "\<Esc>[2 q"
+
+" Don't clear screen on exit
+let &t_te = ""
 
 " Set signcolumn so when gitgutter loads there's no refresh
 set signcolumn=yes
