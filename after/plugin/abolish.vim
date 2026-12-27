@@ -757,3 +757,9 @@ Abolish weigth weight
 Abolish dcotro doctor
 Abolish homeostassi homeostasis
 Abolish tehory theory
+Abolish positoin position
+Abolish scren screen
+Abolish splt split
+Abolish dsplay display
+Abolish c_rigth_arrow c_right_arrow
+Abolish ifle file
