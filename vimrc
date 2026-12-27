@@ -16,6 +16,7 @@ endtry
 
 " folding
 set nofoldenable
+set foldlevelstart=99
 set foldmethod=syntax
 
 " substitution
