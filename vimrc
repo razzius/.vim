@@ -71,7 +71,7 @@ set splitright
 " Make vim : commandline show options vertically
 set wildmenu
 set wildoptions=pum
-set wildmode=longest:full,full
+set wildmode=full
 
 " Make vim wait until full command is entered for things like
 " leader-key-prefixed commands
