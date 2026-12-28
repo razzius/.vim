@@ -181,6 +181,7 @@ function! TrimTrailingWhitespace()
   keeppatterns %s/\s\+$//e
   keeppatterns %s/$\n\+\%$//e
   call winrestview(l:save)
+  redraw
 endfunction
 
 augroup trim-trailing-whitespace
