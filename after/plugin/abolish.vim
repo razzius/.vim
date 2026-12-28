@@ -763,3 +763,4 @@ Abolish splt split
 Abolish dsplay display
 Abolish c_rigth_arrow c_right_arrow
 Abolish ifle file
+Abolish apapche apache
