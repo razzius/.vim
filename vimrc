@@ -2,6 +2,8 @@ if !empty($VIM_TERMINAL) && len(argv()) > 0
   let tapi_args = '["call", "Tapi_TerminalEdit", ["' . argv()[0] . '"]]'
   let escaped_args = '\033]51;' . tapi_args . '\x07'
   silent execute "!echo -e '" . escaped_args . "'"
+elseif len(argv()) == 0
+  call feedkeys("`0")
 endif
 
 try
